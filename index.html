@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Commission — Cosplay / Model Photoshoot</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Anton"', 'sans-serif'],
+            wide: ['"Montserrat"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #000000;
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-white selection:text-black pb-20 sm:pb-12">
+
+  <!-- Minimalist Top Navigation -->
+  <header class="sticky top-0 z-40 bg-black/90 backdrop-blur-sm border-b border-white/20">
+    <div class="max-w-3xl mx-auto px-4 h-12 flex items-center justify-between text-xs font-wide tracking-widest uppercase">
+      <a href="#" class="font-semibold text-white">PORTFOLIO</a>
+      <nav class="flex items-center gap-5 text-neutral-400">
+        <a href="#portfolio" class="hover:text-white transition">Galeri</a>
+        <a href="#packages" class="hover:text-white transition">Paket</a>
+        <a href="#terms" class="hover:text-white transition">Ketentuan</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-3xl mx-auto px-4 pt-12 pb-10 border-b border-white/20">
+    <div class="text-center max-w-md mx-auto">
+      <p class="font-wide text-xs sm:text-sm tracking-[0.25em] uppercase text-white mb-2.5">
+        OPEN COMMISSION
+      </p>
+      
+      <div class="bg-white text-black px-4 py-2 sm:py-2.5">
+        <h1 class="font-display text-4xl sm:text-6xl tracking-tight uppercase leading-none">
+          COSPLAY/MODEL
+        </h1>
+      </div>
+
+      <p class="font-wide font-light text-xl sm:text-3xl tracking-[0.28em] uppercase text-white mt-2.5 pl-[0.28em]">
+        PHOTOSHOOT
+      </p>
+
+      <p class="mt-5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
+        Surakarta • Private Session &amp; Event Slot
+      </p>
+
+      <div class="mt-6 grid grid-cols-2 gap-3">
+        <a href="#packages" class="py-2.5 px-4 bg-white text-black text-xs font-semibold uppercase tracking-wider hover:bg-neutral-200 transition">
+          Lihat Paket
+        </a>
+        <a href="https://instagram.com/pict_of_r" target="_blank" rel="noopener noreferrer" class="py-2.5 px-4 border border-white text-white text-xs font-semibold uppercase tracking-wider hover:bg-white hover:text-black transition">
+          DM Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Unified Symmetrical Portfolio Gallery (8 Photos: 2:3 & 3:2 Paired Rows) -->
+  <section id="portfolio" class="max-w-3xl mx-auto px-4 py-12 border-b border-white/20">
+    <div class="mb-6">
+      <h2 class="font-wide text-sm sm:text-base font-semibold tracking-[0.2em] uppercase text-white">
+        PORTOFOLIO
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-2 gap-3 sm:gap-4" id="gallery-grid">
+      
+      <!-- BARIS 1: Sepasang 2:3 (Vertikal) -->
+      <div class="bg-neutral-900 border border-white/25 overflow-hidden">
+        <img 
+          src="assets/1.jpg"
+          alt="Portofolio 1" 
+          loading="lazy"
+          class="w-full aspect-[2/3] object-cover"
+        />
+      </div>
+
+      <div class="bg-neutral-900 border border-white/25 overflow-hidden">
+        <img 
+          src="assets/5.jpg"
+          alt="Portofolio 2" 
+          loading="lazy"
+          class="w-full aspect-[2/3] object-cover"
+        />
+      </div>
+
+      <!-- BARIS 2: Sepasang 3:2 (Horizontal) -->
+      <div class="bg-neutral-900 border border-white/25 overflow-hidden">
+        <img 
+          src="assets/7.jpg" 
+          alt="Portofolio 3" 
+          loading="lazy"
+          class="w-full aspect-[3/2] object-cover"
+        />
+      </div>
+
+      <div class="bg-neutral-900 border border-white/25 overflow-hidden">
+        <img 
+          src="assets/2.jpg" 
+          alt="Portofolio 4" 
+          loading="lazy"
+          class="w-full aspect-[3/2] object-cover"
+        />
+      </div>
+
+      <!-- BARIS 3: Sepasang 2:3 (Vertikal) -->
+      <div class="bg-neutral-900 border border-white/25 overflow-hidden">
+        <img 
+          src="assets/4.jpg" 
+          alt="Portofolio 5" 
+          loading="lazy"
+          class="w-full aspect-[2/3] object-cover"
+        />
+      </div>
+
+      <div class="bg-neutral-900 border border-white/25 overflow-hidden">
+        <img 
+          src="assets/6.jpg"
+          alt="Portofolio 6" 
+          loading="lazy"
+          class="w-full aspect-[2/3] object-cover"
+        />
+      </div>
+
+      <!-- BARIS 4: Sepasang 3:2 (Horizontal) -->
+      <div class="bg-neutral-900 border border-white/25 overflow-hidden">
+        <img 
+          src="assets/8.jpg"
+          alt="Portofolio 7" 
+          loading="lazy"
+          class="w-full aspect-[3/2] object-cover"
+        />
+      </div>
+
+      <div class="bg-neutral-900 border border-white/25 overflow-hidden">
+        <img 
+          src="assets/3.jpg"
+          alt="Portofolio 8" 
+          loading="lazy"
+          class="w-full aspect-[3/2] object-cover"
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Commission Packages Section -->
+  <section id="packages" class="max-w-3xl mx-auto px-4 py-12 border-b border-white/20">
+    <div class="mb-6">
+      <h2 class="font-wide text-sm sm:text-base font-semibold tracking-[0.2em] uppercase text-white">
+        COMMISSION PACKAGES
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      
+      <!-- Paket 1 (85k) -->
+      <div class="bg-white text-black p-6 flex flex-col justify-between">
+        <div>
+          <h3 class="text-xl sm:text-2xl font-bold tracking-tight">Paket 1 (85k)</h3>
+          <ul class="mt-4 space-y-2 text-sm text-neutral-900 list-disc pl-5">
+            <li>45 Minutes Session</li>
+            <li>1 Model</li>
+            <li>Unlimited Shot</li>
+            <li>10 Foto Edit</li>
+            <li>Outdoor/Indoor</li>
+            <li>File Share via Google Drive</li>
+          </ul>
+        </div>
+
+        <a 
+          href="https://instagram.com/pict_of_r" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          class="mt-7 block text-center w-full py-2.5 px-4 bg-black text-white text-xs font-semibold uppercase tracking-wider hover:bg-neutral-800 transition">
+          Booking via DM
+        </a>
+      </div>
+
+      <!-- Paket 2 (100k) -->
+      <div class="bg-white text-black p-6 flex flex-col justify-between">
+        <div>
+          <h3 class="text-xl sm:text-2xl font-bold tracking-tight">Paket 2 (100k)</h3>
+          <ul class="mt-4 space-y-2 text-sm text-neutral-900 list-disc pl-5">
+            <li>1 Hour Session</li>
+            <li>1/2 Model</li>
+            <li>Unlimited Shot</li>
+            <li>15 Foto Edit</li>
+            <li>Outdoor/Indoor</li>
+            <li>File Share via Google Drive</li>
+          </ul>
+        </div>
+
+        <a 
+          href="https://instagram.com/pict_of_r" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          class="mt-7 block text-center w-full py-2.5 px-4 bg-black text-white text-xs font-semibold uppercase tracking-wider hover:bg-neutral-800 transition">
+          Booking via DM
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Minimalist Terms & Conditions (Accordion) -->
+  <section id="terms" class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-6">
+      <h2 class="font-wide text-sm sm:text-base font-semibold tracking-[0.2em] uppercase text-white">
+        KETENTUAN COMMISSION
+      </h2>
+    </div>
+
+    <div class="border-t border-white/25 divide-y divide-white/25" id="accordion-container">
+      <!-- Item 1 -->
+      <div>
+        <button class="accordion-btn w-full py-4 text-left flex items-center justify-between text-xs sm:text-sm font-medium text-white hover:text-neutral-300 transition cursor-pointer">
+          <span>01. Booking Jadwal &amp; Pembayaran (DP)</span>
+          <span class="accordion-icon text-base font-light">+</span>
+        </button>
+        <div class="accordion-content hidden pb-4 text-xs sm:text-sm text-neutral-400 leading-relaxed">
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>Kunci tanggal sesi foto wajib disertai DP minimal 50%. Tanpa DP, jadwal masih terbuka untuk klien lain.</li>
+            <li>Pelunasan dilakukan maksimal pada hari-H setelah sesi selesai sebelum proses editing dimulai.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div>
+        <button class="accordion-btn w-full py-4 text-left flex items-center justify-between text-xs sm:text-sm font-medium text-white hover:text-neutral-300 transition cursor-pointer">
+          <span>02. Proses Editing, Revisi &amp; Google Drive</span>
+          <span class="accordion-icon text-base font-light">+</span>
+        </button>
+        <div class="accordion-content hidden pb-4 text-xs sm:text-sm text-neutral-400 leading-relaxed">
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>Seluruh foto mentah (JPG) diunggah ke Google Drive maksimal H+1 agar klien dapat memilih foto yang akan diedit.</li>
+            <li>Estimasi pengerjaan edit 3–5 hari kerja setelah daftar pilihan foto diterima.</li>
+            <li>Revisi minor maksimal 2x (sebatas penyesuaian tone warna atau cropping).</li>
+            <li>Link Google Drive aktif selama 30 hari; harap segera mengunduh seluruh file.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div>
+        <button class="accordion-btn w-full py-4 text-left flex items-center justify-between text-xs sm:text-sm font-medium text-white hover:text-neutral-300 transition cursor-pointer">
+          <span>03. Biaya Lokasi, Studio &amp; Transportasi</span>
+          <span class="accordion-icon text-base font-light">+</span>
+        </button>
+        <div class="accordion-content hidden pb-4 text-xs sm:text-sm text-neutral-400 leading-relaxed">
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>Client bebas request lokasi photoshoot (ruang lingkup Surakarta).</li>
+            <li>Harga paket belum termasuk biaya sewa studio atau tempat photoshoot non studio (jika tempat berbayar). Harga sewa studio dan tempat photoshoot ditanggung client.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div>
+        <button class="accordion-btn w-full py-4 text-left flex items-center justify-between text-xs sm:text-sm font-medium text-white hover:text-neutral-300 transition cursor-pointer">
+          <span>04. Reschedule, Pembatalan &amp; Publikasi Portofolio</span>
+          <span class="accordion-icon text-base font-light">+</span>
+        </button>
+        <div class="accordion-content hidden pb-4 text-xs sm:text-sm text-neutral-400 leading-relaxed">
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>Konfirmasi reschedule maksimal H-2 sebelum sesi, dengan maksimal 1 kali reschedule. Jika cuaca hujan deras saat sesi outdoor, jadwal dapat dipindah tanpa biaya tambahan.</li>
+            <li>Pembatalan sepihak dari klien menyebabkan DP hangus.</li>
+            <li>Hasil foto dapat digunakan untuk kebutuhan portofolio media sosial baik oleh fotografer maupun client dengan kredit akun media sosial.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="max-w-3xl mx-auto px-4 pt-6 pb-8 border-t border-white/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
+    <p>Further information &amp; booking via Instagram DM.</p>
+    <div class="flex items-center gap-5 text-white">
+      <a href="https://instagram.com/pict_of_r" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-neutral-300 transition">@pict_of_r</a>
+    </div>
+  </footer>
+
+  <!-- Minimalist Sticky Mobile Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-black border-t border-white/25 px-4 py-2.5 flex items-center justify-between">
+    <span class="text-xs text-neutral-300">Start from <strong class="text-white">85k</strong></span>
+    <a href="https://instagram.com/pict_of_r" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-white text-black text-xs font-semibold uppercase tracking-wider">
+      DM Instagram
+    </a>
+  </div>
+
+  <!-- Vanilla JS -->
+  <script>
+    // Minimalist Accordion
+    document.querySelectorAll('.accordion-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.accordion-icon');
+        const isOpen = !content.classList.contains('hidden');
+
+        document.querySelectorAll('.accordion-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.accordion-icon').forEach(i => i.textContent = '+');
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.textContent = '−';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
